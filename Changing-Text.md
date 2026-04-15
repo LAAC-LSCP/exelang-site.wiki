@@ -34,6 +34,8 @@ Go to https://github.com/LAAC-LSCP/exelang-site, refresh, and search for "change
 
 When you pushed to main, you also started a deployment workflow. Your changes will automatically be deployed online (assuming that your code actually builds). If you wait a minute, then go to the website, you will see your changes have taken effect! Very easy.
 
+NOTE! Pushing directly to main won't work unless you're a code owner to this repository. That is the case if either (1) you've been manually assigned this status or (2) you belong to the LAAC-LSCP GitHub organization. If you are not a code owner, you can always make changes by [creating a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request), but this is a more complex workflow.
+
 ## How Content is Stored
 We did our best to keep content in the markdown files. Generally
 

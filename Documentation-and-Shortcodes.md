@@ -34,7 +34,9 @@ You will find similar shortcodes in other places, such as
 - Shortcodes to add media
 
 Since the docs pages are prone to change, I will add that to create a new documentation page, you can either
+
 (1) Run `hugo new content documentation/bundle/my_file.md` and start adding stuff
+
 (2) Copy one of the doc files in the bundle and just do it manually
 
 If you're developing with Hugo, I should note that Hugo's watch feature is a bit buggy with shortcode html files, and that often you have to manually restart `hugo server`.

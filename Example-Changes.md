@@ -78,3 +78,20 @@ In _meet-the-team.md_ we find icons referenced by name.
 ...
 ```
 This references `world.html`. You can reference another icon simply by changing the name.
+
+## Changing Colors
+Changing colors requires (1) identifying the HTML element whose color you want to change and (2) finding the scss file. There are standard colors available in `_variables.scss`, such as `$elsi-light-blue`.
+
+For example, to change the banner color, we first need to identify the HTML element. Press `CMD⇧C` on Chrome, or go to developer tools and "select an element". The element selected is found to be the `<div>` with class `secondary-banner`. Now you can search for `secondary-banner` in the code, and find it in the `_banner.scss` file. This has `background-color: $elsi-dark-blue`. You can choose from the colors in `_variables.scss`, or use a new color. Here the `$` syntax references a SCSS variable (a feature SCSS has that CSS does not).
+
+Typical SCSS properties for colors are `background-color` and `color` (font color).
+
+Note that if you want to use `rgba` values (rgb with transparency), you need to disable stylelint around them due to Hugo not being able to parse the latest SCSS syntax.
+
+```scss
+/* stylelint-disable */
+$card-box-shadow-dark:
+  rgba(0, 0, 0, 0.05) 0px 4px 6px -1px,
+  rgba(0, 0, 0, 0.05) 0px 2px 4px -2px;
+/* stylelint-enable */
+```

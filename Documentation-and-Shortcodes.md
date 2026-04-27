@@ -40,3 +40,16 @@ Since the docs pages are prone to change, I will add that to create a new docume
 (2) Copy one of the doc files in the bundle and just do it manually
 
 If you're developing with Hugo, I should note that Hugo's watch feature is a bit buggy with shortcode html files, and that often you have to manually restart `hugo server`.
+
+There are also shortcodes for embedding a page. Embedding a page is not always possible for security reasons, but many websites do it (e.g., GitHub pages, readthedocs), or create dedicated links for embedding purposes (e.g., YouTube).
+
+To embed a webpage is easy. Here's an example from the VTC2 documentation
+```markdown
+{{< iframe
+    src="https://arxaqapi.github.io/LAAC-LSCP-documentation/"
+    title="VTC2 Docs"
+    height="480"
+>}}
+```
+
+Here the height is in pixels.
